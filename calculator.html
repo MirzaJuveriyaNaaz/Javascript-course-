@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Calculator</title>
+    <style>
+      /*
+      .number4{
+        display:block;
+      }
+      */
+      button{
+        padding-top:10px;
+        padding-bottom:10px;
+        padding-left:10px;
+        padding-right:10px;
+        margin-right:10px;
+        margin-top:10px;
+        margin-left:10px;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <p class="row1">
+      <button class="clear-button" onclick="calculation='';">C</button>
+      <button class="divide-button" onclick=" calculation=calculation+'/'
+      console.log(calculation);">/</button>
+      <button class="multiply-button" onclick="calculation=calculation+'*';
+      console.log(calculation);">*</button>
+      <button class="delete-button" onclick="calculation=calculation[];
+      console.log(calculation);">X</button>
+    </p>
+    <p class="row2">
+      <button class="number7" onclick="
+      calculation+='7'
+      console.log(calculation);">7</button>
+      <button class="number8" onclick="calculation+='8'
+      console.log(calculation);">8</button>
+      <button class="number9" onclick="calculation+='9'
+      console.log(calculation);">9</button>
+      <button class="subract-button" onclick="calculation=calculation+'-';
+      console.log(calculation);">-</button>
+    </p>
+    <p>
+      <button class="number4" onclick="calculation+='4'
+      console.log(calculation)">4</button>
+      <button class="number5" onclick="calculation+='5'
+      console.log(calculation)">5</button> 
+      <button class="number6" onclick="calculation+='6' 
+      console.log(calculation)">6</button>
+      <button class="add-button" onclick="
+      calculation=calculation+'+';
+      console.log(calculation);
+      ">+</button>
+    </p>
+    <p>
+      <button onclick="calculation+='1'
+      console.log(`${calculation}`)";
+      >1</button>
+      <button  onclick="calculation+='2'
+      console.log(`${calculation}`)">2</button>
+      <button class="number3" onclick="calculation+='3'
+      console.log(`${calculation}`);">3</button>
+      <button class="=" onclick="
+      calculation=eval(calculation)
+      console.log(` total calculation is: ${calculation}`);"
+      >=</button>
+
+
+    </p>
+    <script>
+      let calculation="";
+    </script>
+    
+    
+    
+    
+
+    
+  </body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock Paper Scissor</title>
+  </head>
+  <body>
+    <p>Rock Paper Scissors</p>
+    <button onclick="
+    const computerMove=pickComputerMove();
+    playGame('rock');
+    "
+      >Rock</button>
+    <button onclick="
+    const computerMove=pickComputerMove();
+    playGame('paper');
+
+    
+    ;">Paper</button>
+    <button onclick=" const computerMove=pickComputerMove();
+    playGame('Scissor');
+    ">
+    Scissors</button>
+    <button onclick="score.wins=0,
+    score.losses=0,
+    score.tie=0,
+    localStorage.removeItem('score');"
+    
+
+    >Reset Score</button>
+  
+    <script>
+      /*JSON.parse is used to convert JSON strings back to js object
+       now when we load the page it will load the page from local storage 
+       now the score will start from last count*/
+      let score=JSON.parse(localStorage.getItem('score'))|| {
+        wins:0,
+        losses:0,
+        tie:0,
+    
+      };
+      /*if(!score){
+        score={
+          wins:0,
+          losses:0,
+          tie:0,
+        }*/
+      
+        
+      console.log();
+
+        
+      
+      
+      
+      function pickComputerMove(){
+          const computerPick=Math.random();
+          if(computerPick>=0 && computerPick<0.3){
+              computerMove='rock';
+          }
+          else if(computerPick>=0.3 && computerPick<0.6){
+              computerMove='paper';
+            }
+          else if(computerPick>=0.6 && computerPick<1){
+              computerMove='Scissor';
+            }
+
+
+          return computerMove;
+
+
+      }
+    function playGame(playerMove){
+    let result='';
+    if(playerMove==='rock'){
+      if(computerMove==='rock'){
+            result='tie.';
+          }
+          else if(computerMove==='paper'){
+            result='you lose.';
+          }
+          else if(computerMove==='Scissor'){
+            result='you win.';
+          }
+    
+
+
+    } else if(playerMove==='paper'){
+        if(computerMove==='rock'){
+            result='you win.';
+          }
+          else if(computerMove==='paper'){
+            result='tie.';
+          }
+          else if(computerMove==='Scissor'){
+            result='you lose.';
+          }
+
+          
+    }else if(playerMove==='Scissor'){
+        if(computerMove==='rock'){
+            result='you lose.';
+          }
+          else if(computerMove==='paper'){
+            result='you win.';
+          }
+          else if(computerMove==='Scissor'){
+            result='tie.';
+          }
+      }
+      if(result==='you win.'){
+        score.wins+=1;
+      }
+      else if(result==='you lose.'){
+        score.losses+=1;
+      }
+      else if(result==='tie.'){
+        score.tie+=1;
+      }
+      localStorage.setItem('score',JSON.stringify(score));
+
+alert(`You picked ${playerMove}. Computer picked ${computerMove}. ${result}
+Wins:${score.wins}, losses:${score.losses}, tie:${score.tie}`);
+
+      }
+      
+          
+        
+    </script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Booleans</title>
+  </head>
+  <body>
+    <script>
+      // console.log(3>5);
+      // console.log(typeof 'true');
+      // console.log(5 ==='5.00');
+      // console.log(3>5-2);
+//       if(false){
+//         console.log('hello');
+
+//       }
+//       else{
+//         console.log('else');
+//       }
+
+
+
+// //       console.log(3==5.00); 
+//       console.log(3==='hello');   
+//       if(false){
+//         console.log('hello');
+//       }
+//       else{
+//         console.log('else');
+//       }
+      // const age=15;
+      // if(age>=16){
+      //   console.log('you can drive');
+      // }
+      // else if(age>=14){
+      //   console.log('almost there!');
+      // }
+      // else{
+      //   console.log("you can't drive");
+      // }
+      // //console.log(3<5);
+      // console.log(true || true);
+      // console.log(!true);
+      // if(5){
+      //   console.log('truthy');
+
+      // }
+      // if(''){
+      //   console.log('falsy');
+      // }
+      // const cartQuantity=5;
+      // if(cartQuantity){
+      //   console.log('cart has products');
+      // }
+      // console.log('text'/5);
+      // const result=0?'truthy':'falsy';
+      // console.log(result);
+      // const output=false && 'hello'
+      // console.log(output);
+      // const value=5 && 'hello'
+      // console.log(value);
+      // const currency='EUR'||'USD';
+      // console.log(currency);
+      let hour=9;
+      let name='juveriya'
+      if(hour>6 && hour<=12){
+        console.log(`Good Morning ${name}`);
+      }
+      else if(hour>13 && hour<=17){
+        console.log(`Good Afternoon ${name}`);
+      }
+      else{
+        console.log('Good evening ${name}');
+      }
+      let age=3;
+      let isholiday=false;
+      if(age<=6 || age>=65 (isholiday!==true)){
+        
+            console.log('Discount');
+        
+      }
+      else{
+        console.log('no discount');
+      }
+      function greet(name){
+        if(!name){
+          console.log('Hi there');
+        }
+        else{
+          console.log(`hello ${name}`);
+        }
+       
+      }
+      greet();
+      function convertToFahrenheit(celsius){
+        fahrenheit=(celsius*9/5)+32;
+        return fahrenheit;
+      }
+
+      let tempf=convertToFahrenheit(25);
+      console.log(tempf);
+
+      function convertToCelsius(fahrenheit){
+        celsius=(fahrenheit-32)*5/9;
+        return celsius;
+      }
+      let tempc=convertToCelsius(86);
+      console.log(tempc);
+
+      function convertTemperature(degrees,unit){
+        temp1f=convertToFahrenheit(degrees);
+        temp1c=convertToCelsius(degrees);
+        convertedTemperature=temp1f+unit
+        console.log(convertedTemperature);
+        console.log(temp1c+unit);
+
+      }
+      convertTemperature(25,'C');
+      convertTemperature(86,'F');
+
+      function convertLength(length,from,to){
+        if(from==='Miles'){
+          to=length*1.6;
+          console.log(`mile conversion ${to}KM....`);
+        }
+        
+        else{
+          to=length*0.62;
+          console.log(`mile conversion ${to} Miles`);
+        }
+
+        
+      }
+      convertLength(50,from='Miles',to='KM');
+      convertLength(32,from='KM',to='Miles');
+
+        </script>
+//   </body>
+// </html>

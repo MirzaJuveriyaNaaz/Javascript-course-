@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Objects</title>
+  </head>
+  <body>
+    <script>
+      // const products={
+      //   name:'socks',
+      //   price:1090,
+      // }
+      // console.log(products);
+      // console.log(products.name);
+      // console.log(products.price);
+
+      // products.name='cotton socks';
+      // console.log(products);
+
+      // products.newproperty=true;
+      // console.log(products);
+
+      // delete products.newproperty;
+      // console.log(products);
+      // console.log(typeof products);
+      const product2={
+         name:'shirt',
+         ['delivery-time']:'1 day',
+         rating:{
+          stars:4.5,
+          count:87,
+         },
+         fun: function function1(){
+            console.log('inside function');
+          ;
+         }
+        
+      };
+      console.log(product2);
+      console.log(product2.rating.stars);
+      console.log(product2['name']);
+      console.log(product2['delivery-time']);
+      product2.fun();
+      console.log(typeof console);
+      console.log(typeof console.log);
+      console.log(JSON.stringify(product2)); 
+      const jsonstring=JSON.stringify(product2);
+      console.log(JSON.parse(jsonstring) );
+      console.log('hello'.length);//it is used to find the length of string
+      console.log('hello'.toUpperCase());//it is used to convert string to upper case
+      console.log('HELLO'.toLowerCase());//it is used to convert string to lower case
+       </script>
+  </body>
+</html>
